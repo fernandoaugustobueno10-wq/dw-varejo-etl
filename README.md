@@ -1,4 +1,3 @@
-@'
 # 📊 Data Warehouse & Processo ETL — Varejo (SQL Server para PostgreSQL)
 
 Projeto acadêmico (Disciplina DS340) focado na construção de uma solução completa de Business Intelligence e Engenharia de Dados. O objetivo é extrair dados transacionais de um sistema operacional (OLTP) em **SQL Server** e estruturá-los em um **Data Warehouse (OLAP)** no **PostgreSQL 18**, permitindo análises históricas e gerenciais sem impactar o ambiente de produção.
